@@ -165,7 +165,6 @@ androguard dtrace package_name -m "ipc/*"  -m "webviews/*" -m "modules/**"
 ## APK
 
 ## DEX
-### Documentation for ACCESS_FLAGS and TYPE_DESCRIPTOR
 
 #### ACCESS_FLAGS
 
